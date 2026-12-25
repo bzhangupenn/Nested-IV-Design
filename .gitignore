@@ -1,0 +1,5 @@
+.Rhistory
+.RData
+.DS_Store
+# PLCO data must not be committed
+application/*.csv
