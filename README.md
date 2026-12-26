@@ -42,7 +42,7 @@ This takes about 15 minutes on one core and writes every table to `results/`. Ea
 
 ## Trial data
 
-The matched PLCO data are not distributed. De-identified trial data can be requested from the National Cancer Institute's [Cancer Data Access System](https://cdas.cancer.gov/datasets/plco/22/). `application/plco_analysis.R` describes the file it expects. `Rscript tests/plco_synthetic.R` runs it on synthetic data with the uptake and case counts of Table 5.
+The matched PLCO data are not distributed. De-identified trial data can be requested from the National Cancer Institute's [Cancer Data Access System](https://cdas.cancer.gov/datasets/plco/22/). `application/plco_analysis.R` describes the file it expects. `Rscript tests/plco_synthetic.R` runs it on synthetic data with the uptake and seven-year case counts of Table 5. The primary outcome is colorectal cancer confirmed within 7 years of randomization; the script also reports horizons of 5 and 10 years and all follow-up.
 
 The code that constructs the matched strata is not included.
 
