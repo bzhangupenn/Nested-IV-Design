@@ -1,5 +1,5 @@
 # Runs the trial analysis on synthetic data with the uptake and seven-year case counts of
-# Table 5. Which members of a stratum are screened or have cancer is random, so for the
+# Table 4. Which members of a stratum are screened or have cancer is random, so for the
 # primary analysis point estimates are those of the paper and interval limits are close to,
 # not equal to, those of the paper. No case occurs after 7 years, so the longer horizons
 # repeat the primary analysis; the 5-year results are arbitrary.

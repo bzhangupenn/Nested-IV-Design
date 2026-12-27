@@ -10,7 +10,7 @@ R code for the simulations and the trial analysis in *Design-based nested instru
 | `R/dgp.R` | Data-generating processes of Section 5 |
 | `simulations/1_randomization.R` | Section 5.1: Tables 2 and S2-S8 |
 | `simulations/2_partly_biased.R` | Section 5.2: Tables 3 and S9 |
-| `simulations/3_homogeneity.R` | Section 5.3: Table 4 |
+| `simulations/3_homogeneity.R` | Sections 5.1 and S3.4: Table S10 |
 | `application/plco_analysis.R` | Section 6: PLCO trial |
 | `tests/` | Checks of the functions, and a run of the trial analysis on synthetic data |
 | `results/` | Output of the simulation scripts, one CSV file per table |
@@ -42,7 +42,7 @@ This takes about 15 minutes on one core and writes every table to `results/`. Ea
 
 ## Trial data
 
-The matched PLCO data are not distributed. De-identified trial data can be requested from the National Cancer Institute's [Cancer Data Access System](https://cdas.cancer.gov/datasets/plco/22/). `application/plco_analysis.R` describes the file it expects. `Rscript tests/plco_synthetic.R` runs it on synthetic data with the uptake and seven-year case counts of Table 5. The primary outcome is colorectal cancer confirmed within 7 years of randomization; the script also reports horizons of 5 and 10 years and all follow-up.
+The matched PLCO data are not distributed. De-identified trial data can be requested from the National Cancer Institute's [Cancer Data Access System](https://cdas.cancer.gov/datasets/plco/22/). `application/plco_analysis.R` describes the file it expects. `Rscript tests/plco_synthetic.R` runs it on synthetic data with the uptake and seven-year case counts of Table 4. The primary outcome is colorectal cancer confirmed within 7 years of randomization; the script also reports horizons of 5 and 10 years and all follow-up.
 
 The code that constructs the matched strata is not included.
 

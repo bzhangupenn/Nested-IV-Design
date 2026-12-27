@@ -1,4 +1,4 @@
-# Section 5.3 and Table 4: level and power of the test of treatment effect homogeneity
+# Section 5.1, Section S3.4 and Table S10: level and power of the test of treatment effect homogeneity
 # (Theorem 2) under Assumption 1.
 # Usage (from the repository root): Rscript simulations/3_homogeneity.R [replicates]
 source("R/inference.R"); source("R/dgp.R")
@@ -41,4 +41,4 @@ long <- cbind(grid[, c("I", "p", "delta")], t(sapply(seq_len(nrow(grid)), functi
 wide <- reshape(long[, c("I", "p", "delta", "reject")], direction = "wide",
                 idvar = c("I", "p"), timevar = "delta")
 wide$ratio <- long$ratio[long$delta == 0]
-write.csv(wide, "results/table4.csv", row.names = FALSE)
+write.csv(wide, "results/tableS10.csv", row.names = FALSE)
